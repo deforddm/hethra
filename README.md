@@ -16,3 +16,4 @@ Download page: https://deforddm.github.io/hethra/
 
 History: versions up to 0.40 were published from deforddm/from-the-ranks (folder `hethra/`). Moved here on Nov 28, 2026.
 Builds up to 0.40 check the old address for updates, so they need a manual download of the next version once.
+0.41 is the first build shipped from here; from 0.41 on, installed copies update themselves from this repo.
